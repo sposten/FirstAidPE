@@ -844,9 +844,9 @@ Opioids (prescription pain medicines, heroin, and especially fentanyl, which is 
 **What to do:**
 
 1. **Try to wake them**: shout their name, rub hard on the breastbone with your knuckles.
-2. **Call 911.**
-3. **Give naloxone** if you have it. Naloxone (Narcan and others) blocks opioids and can restore breathing. In the US, 4 mg naloxone nasal spray has been sold **over the counter** since 2023. To use the nasal spray (per the label and MedlinePlus): lay them on their back, insert the nozzle into one nostril until your fingers touch the nose, and press the plunger firmly. Don't prime or test it first.
-4. **If they're not breathing normally, start CPR with breaths.** Overdose is a breathing problem, so rescue breaths matter.
+2. **Call 911** and send someone for **naloxone and an AED** if available.
+3. **If they're not breathing normally (or only gasping), start CPR with breaths right away** and use an AED as soon as one arrives. Overdose is a breathing problem, so rescue breaths matter (use compression-only CPR if you can't give breaths). **Do not delay CPR to look for or give naloxone**; naloxone won't restart a stopped heart.
+4. **Give naloxone** as soon as it is available (without delaying CPR if they aren't breathing). Naloxone (Narcan and others) blocks opioids and can restore breathing. In the US, 4 mg naloxone nasal spray has been sold **over the counter** since 2023. To use the nasal spray (per the label and MedlinePlus): lay them on their back, insert the nozzle into one nostril until your fingers touch the nose, and press the plunger firmly. Don't prime or test it first.
 5. **If they're breathing,** put them in the recovery position.
 6. **If they don't wake up or breathe normally within 2–3 minutes**, or they wake and then slip back, **give another dose in the other nostril with a new device**, and keep doing so every 2–3 minutes while you wait.
 7. **Stay with them.** Naloxone can wear off before the opioid does, so they can stop breathing again. They may wake up confused or in withdrawal; stay calm and keep them from using more.
@@ -1420,7 +1420,7 @@ Print this for a kit lid or closet door. Section numbers point to details. It's 
 | Chest pain | 911; aspirin if alert adult and no allergy or doctor's "no" | 20 |
 | Face droop, arm drift, speech trouble | 911, note time last normal | 20 |
 | Allergic reaction with breathing or circulation trouble | Their epinephrine, 911, second dose if no improvement and EMS > 5–10 min | 22 |
-| Unresponsive with slow or no breathing, possible opioids | 911, naloxone, CPR with breaths if not breathing normally | 23 |
+| Unresponsive with slow or no breathing, possible opioids | 911, AED; start CPR with breaths right away if not breathing normally; give naloxone without delaying CPR | 23 |
 | Hot and confused | 911, cool now: neck-down cold water immersion | 24 |
 | Cold and confused | 911, handle gently, hypothermia wrap, no rubbing | 25 |
 | Pulled from water | CPR with breaths if not breathing normally; hospital for anyone resuscitated | 26 |
