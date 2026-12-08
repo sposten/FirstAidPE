@@ -778,7 +778,7 @@ A seizure is a burst of abnormal electrical activity in the brain. Besides stiff
 During a seizure:
 
 1. **Protect from injury.** Help the person to the ground, clear hard or sharp objects away, and put something soft under their head.
-2. **Turn them onto their side** (recovery position) to keep the airway clear.
+2. **Gently turn them onto their side** if you can do so safely without forcing them—or place them in the recovery position as soon as the shaking stops—to keep the airway clear.
 3. **Time it.**
 4. **Don't restrain them, and don't put anything in their mouth.** People cannot "swallow their tongue." No food, drink or pills until they're fully awake.
 5. **Stay with them.** Afterward they'll often be confused and tired; reassure them and protect their privacy.
