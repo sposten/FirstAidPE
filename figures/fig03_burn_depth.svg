@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" width="780" height="340" role="img">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/></marker>
+  </defs>
+  <rect x="0" y="0" width="780" height="340" fill="#ffffff"/>
+<rect x="30" y="60" width="720" height="40" fill="#fde2cf" stroke="#cbd5e1"/>
+<text x="742" y="82" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#475569" text-anchor="end" font-weight="normal">Epidermis</text>
+<rect x="30" y="100" width="720" height="90" fill="#f7c3a3" stroke="#cbd5e1"/>
+<text x="742" y="122" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#475569" text-anchor="end" font-weight="normal">Dermis</text>
+<rect x="30" y="190" width="720" height="110" fill="#fbe7a1" stroke="#cbd5e1"/>
+<text x="742" y="212" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#475569" text-anchor="end" font-weight="normal">Fat and deeper tissue</text>
+<path d="M 90 60 Q 150 165.0 210 60 Z" fill="#dc2626" fill-opacity="0.55" stroke="#dc2626" stroke-width="2"/>
+<text x="150" y="30" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Superficial</text>
+<text x="150" y="48" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">red, painful, no blisters</text>
+<text x="150" y="325" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="normal">usually heals on its own</text>
+<path d="M 330 60 Q 390 217.5 450 60 Z" fill="#dc2626" fill-opacity="0.55" stroke="#dc2626" stroke-width="2"/>
+<text x="390" y="30" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Partial-thickness</text>
+<text x="390" y="48" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">blisters, wet, very painful</text>
+<text x="390" y="325" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle" font-weight="normal">care if bigger than palm</text>
+<path d="M 560 60 Q 620 322.5 680 60 Z" fill="#dc2626" fill-opacity="0.55" stroke="#dc2626" stroke-width="2"/>
+<text x="620" y="30" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="bold">Full-thickness</text>
+<text x="620" y="48" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle" font-weight="normal">white, leathery or charred</text>
+<text x="620" y="325" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="normal">always needs medical care</text>
+</svg>

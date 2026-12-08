@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 520" width="780" height="520" role="img">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/></marker>
+  </defs>
+  <rect x="0" y="0" width="780" height="520" fill="#ffffff"/>
+<rect x="10" y="10" width="760" height="500" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="30" y="42" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#0f172a" text-anchor="start" font-weight="bold">SOAP note: Hollow Pine Lake, campsite 7, Sunday</text>
+<rect x="25" y="60" width="730" height="90" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<rect x="25" y="60" width="44" height="90" rx="6" fill="#2563eb"/>
+<text x="47" y="114.0" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold">S</text>
+<text x="82" y="82" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">Subjective</text>
+<text x="82" y="102" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal">Luis, 24, male. Fell about 8 ft from rocks onto a broken branch, 09:40.</text>
+<text x="82" y="122" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal">Complains of right thigh pain and feeling cold. No neck or back pain.</text>
+<text x="82" y="142" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal">No allergies, no meds, no medical history. Ate 08:00. Event: slipped on loose slab.</text>
+<rect x="25" y="162" width="730" height="90" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+<rect x="25" y="162" width="44" height="90" rx="6" fill="#16a34a"/>
+<text x="47" y="216.0" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold">O</text>
+<text x="82" y="184" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#16a34a" text-anchor="start" font-weight="bold">Objective</text>
+<text x="82" y="204" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal">Deep wound inner right thigh, bright red spurting blood. Bump back of head.</text>
+<text x="82" y="224" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal">Tender left wrist, no deformity. Moves all limbs, CSM normal in both feet.</text>
+<text x="82" y="244" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal">09:50  AVPU A, HR 128, RR 24, pale, cool, sweaty.   10:30  A, HR 104, RR 18, pale, warm.</text>
+<rect x="25" y="264" width="730" height="70" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+<rect x="25" y="264" width="44" height="70" rx="6" fill="#d97706"/>
+<text x="47" y="308.0" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold">A</text>
+<text x="82" y="286" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#d97706" text-anchor="start" font-weight="bold">Assessment</text>
+<text x="82" y="306" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal">1. Life-threatening bleeding, right thigh: controlled by tourniquet.</text>
+<text x="82" y="326" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal">2. Possible shock (improving).   3. Cold.   4. Possible left wrist injury.</text>
+<rect x="25" y="346" width="730" height="90" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<rect x="25" y="346" width="44" height="90" rx="6" fill="#dc2626"/>
+<text x="47" y="400.0" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="bold">P</text>
+<text x="82" y="368" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">Plan</text>
+<text x="82" y="388" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal">Tourniquet high right thigh 09:42: do NOT loosen. Flat on pad, bag, foil, hat.</text>
+<text x="82" y="408" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal">Vitals every 5 to 10 min. Nothing by mouth. 911 via satellite SOS 09:46.</text>
+<text x="82" y="428" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#0f172a" text-anchor="start" font-weight="normal">Runners to trailhead 09:55. Watch: bleeding through, rising pulse, drowsiness.</text>
+<text x="30" y="498" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#475569" text-anchor="start" font-weight="normal">Written by: Maya.  Handed to EMS 10:31.</text>
+</svg>
