@@ -987,7 +987,7 @@ Most spider bites are harmless. In the US, **black widows** can cause severe cra
 
 #### Jellyfish
 
-Remove tentacles by lifting them off without bare hands (tweezers, a gloved hand, a card), or rinse with **seawater** (not fresh water). Then **hot water** (as hot as the person can comfortably tolerate, not scalding) helps the pain. Watch for breathing trouble or shock. Vinegar, urine, baking soda and meat tenderizer haven't been shown to help consistently.
+Remove tentacles by lifting or pulling them off without bare hands (tweezers or a gloved hand)—avoid scraping the skin, which can trigger more stinging—or rinse with **seawater** (not fresh water). Then **hot water** (as hot as the person can comfortably tolerate, not scalding) helps the pain. Watch for breathing trouble or shock. Vinegar, urine, baking soda and meat tenderizer haven't been shown to help consistently (vinegar is used in some regions for specific box jellyfish, but can worsen stings from other species).
 
 #### Animal Bites
 
