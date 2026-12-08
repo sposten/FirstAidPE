@@ -159,11 +159,13 @@ def fig_burn_depth() -> None:
         body.append(f'<rect x="{x0}" y="{y}" width="{x1 - x0}" height="{hh}" fill="{col}" '
                     f'stroke="{BORDER}"/>')
         body.append(text(x1 - 8, y + 22, name, 13, MUTED, "end"))
-    cols = [(150, 100, "Superficial", "red, painful, no blisters", "usually heals on its own"),
-            (390, 150, "Partial-thickness", "blisters, wet, very painful", "care if bigger than palm"),
-            (620, 250, "Full-thickness", "white, leathery or charred", "always needs medical care")]
+    # depth = how far the wedge reaches below the skin surface (y=60); a quadratic
+    # Bezier apex reaches halfway to its control point, so the control sits at 2x.
+    cols = [(150, 30, "Superficial", "red, painful, no blisters", "usually heals on its own"),
+            (390, 95, "Partial-thickness", "blisters, wet, very painful", "care if bigger than palm"),
+            (620, 185, "Full-thickness", "white, leathery or charred", "always needs medical care")]
     for cx, depth, name, look, care in cols:
-        body.append(f'<path d="M {cx - 60} 60 Q {cx} {60 + depth * 1.05} {cx + 60} 60 Z" '
+        body.append(f'<path d="M {cx - 60} 60 Q {cx} {60 + 2 * depth} {cx + 60} 60 Z" '
                     f'fill="{RED}" fill-opacity="0.55" stroke="{RED}" stroke-width="2"/>')
         body.append(text(cx, 30, name, 16, INK, "middle", "bold"))
         body.append(text(cx, 48, look, 12, MUTED, "middle"))
@@ -253,7 +255,7 @@ def fig_soap() -> None:
         ]),
         ("O", "Objective", GREEN, [
             "Deep wound inner right thigh, bright red spurting blood. Bump back of head.",
-            "Tender left wrist, no deformity. Moves all limbs, CSM normal in both feet.",
+            "Tender left wrist, no deformity. Moves all limbs; CSM normal in left foot and both hands.",
             "09:50  AVPU A, HR 128, RR 24, pale, cool, sweaty.   10:30  A, HR 104, RR 18, pale, warm.",
         ]),
         ("A", "Assessment", AMBER, [
@@ -286,19 +288,22 @@ def fig_soap() -> None:
 
 # ---------------------------------------------------------------- fig 7
 def fig_kits() -> None:
-    w, h = 780, 420
-    core = ["Gloves", "Tourniquet", "Packing gauze", "Pressure bandage", "Pocket mask",
-            "Shears", "Naloxone", "Glucose tabs"]
+    # Mirrors the §33 checklist table: core = "Yes" in all three kits.
+    w, h = 780, 450
+    core = ["Gloves", "Pocket mask", "Tourniquet", "Packing gauze", "Pressure bandage",
+            "Dressings + tape", "Blister care", "Shears", "Tweezers / tick tool",
+            "Malleable splint", "Naloxone", "Glucose tabs", "Personal meds",
+            "Headlamp", "Medical info card"]
     kits = [
-        ("Home", BLUE, BLUE_SOFT, ["Cold pack", "Burn dressings", "Eyewash", "Tweezers",
-                                    "OTC meds (labels)", "Thermometer"]),
-        ("Car", GREEN, GREEN_SOFT, ["Emergency blanket", "Splint", "Flashlight",
-                                     "Reflective vest", "Notebook + pencil", "Water"]),
-        ("Day pack", AMBER, AMBER_SOFT, ["Emergency blanket", "Malleable splint",
-                                          "Blister care", "Tick tool", "Irrigation bag",
-                                          "SOAP forms"]),
+        ("Home", BLUE, BLUE_SOFT, ["Irrigation syringe", "Instant cold pack",
+                                    "OTC meds (labels)", "Chest seal (optional)"]),
+        ("Car", GREEN, GREEN_SOFT, ["Emergency blanket", "Instant cold pack",
+                                     "Notebook + pencil", "Chest seal (optional)"]),
+        ("Day pack", AMBER, AMBER_SOFT, ["Emergency blanket", "Irrigation syringe",
+                                          "OTC meds (labels)", "SOAP forms + pencil",
+                                          "Chest seal (optional)"]),
     ]
-    body = [f'<rect x="20" y="15" width="740" height="110" rx="10" fill="{RED_SOFT}" '
+    body = [f'<rect x="20" y="15" width="740" height="175" rx="10" fill="{RED_SOFT}" '
             f'stroke="{RED}" stroke-width="2"/>',
             text(390, 42, "Core in every kit", 17, RED, "middle", "bold")]
     for i, item in enumerate(core):
@@ -309,11 +314,11 @@ def fig_kits() -> None:
         body.append(text(bx + 80, cy, item, 13, INK, "middle"))
     for k, (name, col, soft, items) in enumerate(kits):
         x0 = 20 + k * 250
-        body.append(f'<rect x="{x0}" y="140" width="240" height="265" rx="10" fill="{soft}" '
+        body.append(f'<rect x="{x0}" y="205" width="240" height="230" rx="10" fill="{soft}" '
                     f'stroke="{col}" stroke-width="2"/>')
-        body.append(text(x0 + 120, 168, name + " adds", 17, col, "middle", "bold"))
+        body.append(text(x0 + 120, 233, name + " adds", 17, col, "middle", "bold"))
         for i, item in enumerate(items):
-            yy = 200 + i * 33
+            yy = 268 + i * 33
             body.append(f'<rect x="{x0 + 20}" y="{yy - 18}" width="200" height="26" rx="5" '
                         f'fill="{WHITE}" stroke="{col}"/>')
             body.append(text(x0 + 120, yy, item, 13, INK, "middle"))

@@ -1147,7 +1147,7 @@ Skip the giant boxes full of tiny bandages; build small, targeted kits, know eve
 
 ![Three first aid kits side by side: home, car and day pack, showing the core items each one holds](figures/fig07_kit_layout.svg)
 
-*Figure 12. Three kits, one core. Every kit carries gloves and severe-bleeding tools; the rest scales with where you'll be and how far help is.*
+*Figure 12. Three kits, one core. Every kit carries gloves, severe-bleeding tools and the basics from the §33 checklist; the rest scales with where you'll be and how far help is.*
 
 | Item | Home | Car | Pack | Have it? |
 |---|---|---|---|---|
@@ -1202,7 +1202,7 @@ This part follows six friends on a two-night camping trip to Hollow Pine Lake, a
 - **Scene and primary survey, in two seconds:** awake, talking, breathing fine, bleeding but not spurting. Not an emergency. Maya has him sit down.
 - **Gloves and pressure:** she presses a gauze pad on the cut and has Theo hold his hand up and keep pressing for 10 minutes.
 - **Clean:** once it stops, she irrigates it with drinking water from a squeeze bottle until there's no onion or grit left, then checks it in headlamp light: about a centimeter long, edges come together, he can bend and straighten the thumb normally, normal feeling in the tip.
-- **Cover:** a non-stick dressing and tape;
+- **Cover:** a non-stick dressing and tape.
 - **Plan:** watch for infection over the weekend. His tetanus booster is current. If the edges had gaped, if he couldn't move the thumb normally, or if the tip were numb, it would have meant a trip to urgent care tonight.
 
 > [!NOTE]
@@ -1542,6 +1542,7 @@ Who (age, history, allergies, meds) → What happened and when → What we found
 ### O
 - **Opioid:** a class of pain-relieving drugs (including heroin and fentanyl) that can stop breathing in overdose.
 - **OPQRST:** a pain-description aid: Onset, Provokes, Quality, Radiation, Severity, Time.
+- **OTC (over-the-counter):** medicines sold without a prescription, such as pain relievers and antihistamines; follow the label.
 
 ### P
 - **Physical counterpressure maneuvers:** muscle-tensing moves (such as crossing and squeezing the legs) that can head off fainting.
