@@ -793,7 +793,7 @@ Fainting is a brief loss of consciousness from a temporary drop in blood flow to
 
 **Low blood sugar (hypoglycemia)** comes on fast: shakiness, sweating, hunger, irritability, confusion, odd behavior that can look like drunkenness, and eventually seizures or unresponsiveness. It's common in people who take insulin or certain diabetes pills, especially after exercise or a skipped meal.
 
-- If the person is **awake and able to swallow**, give sugar: **glucose tablets are best**, then glucose gel, and otherwise simple sugars such as juice, regular (not diet) soda or candy.
+- If the person is **awake and able to swallow**, give **15–20 grams of sugar**: **glucose tablets are best** (typically 3–4 tablets), then glucose gel, and otherwise simple sugars such as about 4–5 ounces (half a cup) of fruit juice or regular (not diet) soda, or candy.
 - **Call 911** if they can't swallow, have a seizure, or **don't improve within 10 minutes**.
 - **Never put food or drink in the mouth of someone who isn't awake** or can't swallow.
 - If the person has their own prescribed **glucagon** (an injection or nasal spray) and you've been shown how, you can help them use it.
@@ -1437,7 +1437,7 @@ Print this for a kit lid or closet door. Section numbers point to details. It's 
 | Nosebleed | Sit, lean forward, pinch soft part | 10–15 min |
 | Lightning | Stay sheltered after last thunder | 30 min |
 | Seizure | Call 911 if longer than | 5 min |
-| Low sugar | Call 911 if no improvement after sugar within | 10 min |
+| Low sugar | Give 15–20 g sugar if awake; call 911 if no improvement within | 10 min |
 
 ### Myths to Ignore
 
