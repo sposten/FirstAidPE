@@ -395,7 +395,7 @@ Lower them carefully to the ground, make sure 911 has been called, and **start C
 
 1. Sit or kneel and lay the baby **face down along your forearm**, head lower than the chest, supporting the jaw (not the throat) with your hand. Rest your forearm on your thigh.
 2. Give **5 back blows** between the shoulder blades with the heel of your hand.
-3. Sandwich the baby between your arms, turn them **face up** with the head still lower, and give **5 chest thrusts** on the lower half of the breastbone (the same spot and technique as infant compressions).
+3. Sandwich the baby between your arms, turn them **face up** with the head still lower, and give **5 chest thrusts** on the lower half of the breastbone using the **heel of one hand** (the 2025 AHA technique; some courses still teach two fingers while updating).
 4. **Alternate 5 back blows and 5 chest thrusts** until the object comes out or the baby becomes unresponsive. **No abdominal thrusts for infants**; they can injure the abdomen.
 5. If the baby becomes unresponsive, call 911 (if not done) and start infant CPR.
 
