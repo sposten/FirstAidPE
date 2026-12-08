@@ -976,7 +976,7 @@ In North America, most venomous bites are from pit vipers (rattlesnakes, copperh
 
 #### Spiders and Scorpions
 
-Most spider bites are harmless. In the US, **black widows** can cause severe cramping pain and muscle rigidity, and **brown recluse** bites can cause a slowly worsening wound. Call 911 for symptoms throughout the body (trouble breathing, muscle rigidity, dizziness, confusion). Seek care if pain spreads or becomes severe, a wound opens up, or symptoms spread. Cold packs and over-the-counter pain relievers help local pain.
+Most spider bites and scorpion stings are harmless. In the US, **black widows** can cause severe cramping pain and muscle rigidity, **brown recluse** bites can cause a slowly worsening wound, and **bark scorpions** (in the US Southwest) can cause severe pain, muscle cramping and breathing trouble, especially in young children. Call 911 for symptoms throughout the body (trouble breathing, muscle rigidity, dizziness, confusion). Seek care if pain spreads beyond the site or isn't controlled by over-the-counter pain relievers, or if a wound opens up. Cold packs and over-the-counter pain relievers help local pain.
 
 #### Bees, Wasps and Hornets
 
