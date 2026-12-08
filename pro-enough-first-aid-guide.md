@@ -1476,8 +1476,8 @@ Who (age, history, allergies, meds) → What happened and when → What we found
 ### C
 - **Cardiac arrest:** the heart suddenly stops pumping effectively; the person collapses and stops breathing normally.
 - **CDC (Centers for Disease Control and Prevention):** the US public health agency.
-- **Chest seal (vented):** a dressing for open chest wounds with a valve that lets air out but not in.
 - **CERT (Community Emergency Response Team):** FEMA-backed local volunteer teams trained in disaster first aid and light rescue.
+- **Chest seal (vented):** a dressing for open chest wounds with a valve that lets air out but not in.
 - **Concussion:** a mild traumatic brain injury.
 - **Consent / implied consent:** permission to help; implied when a person can't respond.
 - **COSPAS-SARSAT:** the international satellite system that relays distress signals from emergency beacons.
@@ -1495,8 +1495,8 @@ Who (age, history, allergies, meds) → What happened and when → What we found
 - **Evisceration:** abdominal organs protruding through a wound.
 
 ### F
-- **Febrile seizure:** a seizure in a young child caused by fever.
 - **F.A.S.T.:** stroke recognition: Face drooping, Arm weakness, Speech difficulty, Time to call 911.
+- **Febrile seizure:** a seizure in a young child caused by fever.
 - **Fentanyl:** a very potent synthetic opioid often found in street drugs.
 - **Fracture:** a broken bone; **open** if the skin is broken over it.
 - **Frostbite / frostnip:** frozen tissue / its reversible early warning stage.
@@ -1526,15 +1526,15 @@ Who (age, history, allergies, meds) → What happened and when → What we found
 - **Litter:** a stretcher used to carry a patient.
 
 ### M
-- **Mechanism of injury:** how an injury happened (a fall, a crash), which hints at what to look for.
 - **Malleable splint:** a foam-covered aluminum strip shaped by hand to splint injuries.
+- **Mechanism of injury:** how an injury happened (a fall, a crash), which hints at what to look for.
 - **Mental Health First Aid:** a course teaching how to help someone in a mental health crisis.
 
 ### N
-- **Nitroglycerin:** a prescribed heart medicine some people take for chest pain.
 - **Naloxone:** a medicine that reverses opioid overdose; sold over the counter as a nasal spray in the US.
 - **neffy:** a brand of nasal epinephrine spray approved by the FDA in 2024.
 - **Nitrile:** a synthetic rubber used for latex-free disposable gloves.
+- **Nitroglycerin:** a prescribed heart medicine some people take for chest pain.
 - **NOAA (National Oceanic and Atmospheric Administration):** runs the US beacon registration database (and the NWS).
 - **NOLS:** a nonprofit outdoor school that teaches wilderness medicine courses.
 - **NWS (National Weather Service):** the US weather agency; source of lightning safety rules.
@@ -1554,8 +1554,8 @@ Who (age, history, allergies, meds) → What happened and when → What we found
 - **Pulse oximeter:** a finger clip that estimates blood oxygen; useful but error-prone.
 
 ### R
-- **Rescue breaths:** breaths given to a person who isn't breathing, mouth to mouth or through a mask.
 - **Recovery position:** lying on the side to keep the airway clear in someone breathing but not fully awake.
+- **Rescue breaths:** breaths given to a person who isn't breathing, mouth to mouth or through a mask.
 
 ### S
 - **SAMPLE:** history aid: Signs and symptoms, Allergies, Medications, Pertinent past history, Last intake and output, Events.
